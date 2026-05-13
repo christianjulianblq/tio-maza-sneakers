@@ -15,7 +15,7 @@ export type Product = {
   featured?: boolean;
 };
 
-export const WHATSAPP_NUMBER = "5214421873204";
+export const WHATSAPP_NUMBER = "524491095032";
 
 export const products: Product[] = [
   {
